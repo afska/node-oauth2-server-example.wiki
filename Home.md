@@ -8,7 +8,7 @@ coffee src/seed.coffee # creates the test user and app
 npm start # runs the server
 ```
 
-## Example using the `password` and `authorization_code` grant types
+### Example using the `password` and `authorization_code` grant types
 #### If you go to /...
 ![1](https://cloud.githubusercontent.com/assets/1631752/7947211/150ba8d6-0952-11e5-862b-3094fc76b89f.PNG)
 
