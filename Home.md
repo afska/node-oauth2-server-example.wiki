@@ -21,16 +21,17 @@ npm start # runs the server
 #### ...and do an OAuth2 request...
 ![4](https://cloud.githubusercontent.com/assets/1631752/7947222/1d254a4a-0952-11e5-8136-768783826403.PNG)
 
-#### ...all is fine :smiley:
+#### ...all is fine :smiley:...
 ![5](https://cloud.githubusercontent.com/assets/1631752/7947224/20482300-0952-11e5-873f-a4d7509e4c17.PNG)
 
-#### Maybe you want to authorize the application...
+#### ...and the doors will open.
 ![6](https://cloud.githubusercontent.com/assets/1631752/7947230/22df8cca-0952-11e5-9ef3-d50665f1f41d.PNG)
 
-#### ...probably, a code will be generated...
+#### Maybe you want to authorize the application...
 ![7](https://cloud.githubusercontent.com/assets/1631752/7947233/25341130-0952-11e5-85ef-5b7638c7f5c4.PNG)
 
-#### you can exchange that code by a token! be quickly, it expires!
+#### ...probably, a code will be generated.
 ![8](https://cloud.githubusercontent.com/assets/1631752/7947236/2769ae88-0952-11e5-8e72-eff02ad9b798.PNG)
 
+#### You can exchange that code by a token! be quickly, it expires!
 ![9](https://cloud.githubusercontent.com/assets/1631752/7947237/2a012270-0952-11e5-8650-a30b7a887eb8.PNG)
