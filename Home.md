@@ -21,7 +21,7 @@ npm start # runs the server
 #### ...and do an OAuth2 request...
 ![4](https://cloud.githubusercontent.com/assets/1631752/7947222/1d254a4a-0952-11e5-8136-768783826403.PNG)
 
-#### All is fine :smiley:
+#### ...all is fine :smiley:
 ![5](https://cloud.githubusercontent.com/assets/1631752/7947224/20482300-0952-11e5-873f-a4d7509e4c17.PNG)
 
 #### Maybe you want to authorize the application...
